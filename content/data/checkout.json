@@ -1,0 +1,383 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "24/7 Emergency & Ambulance",
+  "link2": {
+    "text": "Your privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Find us",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text2": "Upasham",
+  "text3": "CLINIC & DIAGNOSTICS",
+  "link5": {
+    "text": "Departments",
+    "href": "/#departments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Doctors",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Tests",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Packages",
+    "href": "/tests#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Secure request",
+  "text5": "0",
+  "link11": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Doctors",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Request details",
+  "text7": "Step 2 of 3",
+  "text8": "Two details, then WhatsApp.",
+  "text9": "We ask only for what the front desk needs to confirm your serial. Your details stay in this browser until you press send inside WhatsApp.",
+  "text10": "1",
+  "text11": "Choose",
+  "text12": "2",
+  "text13": "Details",
+  "text14": "3",
+  "text15": "WhatsApp",
+  "text16": "Nothing to request yet",
+  "text17": "Start with a consultant, add a diagnostic test, or do both. The test bag and doctor selection meet here.",
+  "link13": {
+    "text": "Find a doctor",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Browse tests",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Already sent a request?",
+  "text19": "· WhatsApp",
+  "text20": "Saved family profiles",
+  "text21": "Tap a card to fill the form. Stored in this browser only.",
+  "text22": "Clear saved details",
+  "text23": "Patient details",
+  "text24": "Who is this request for?",
+  "text25": "Myself",
+  "text26": "Someone else",
+  "text27": "Patient name",
+  "text28": "Age",
+  "text29": "Gender",
+  "text30": "Select",
+  "text31": "Female",
+  "text32": "Male",
+  "text33": "Other",
+  "text34": "Mobile number",
+  "text35": "We use this number for the serial confirmation. Any Bangladeshi mobile number works.",
+  "text36": "Relation to you",
+  "text37": "Select relation",
+  "text38": "Mother",
+  "text39": "Father",
+  "text40": "Spouse",
+  "text41": "Child",
+  "text42": "Sibling",
+  "text43": "Other",
+  "text44": "Concern in a few words",
+  "text45": "(optional)",
+  "text46": "Do not send emergency details here. For an emergency, call the hotline.",
+  "text47": "Diagnostic tests",
+  "text48": "When should we collect the sample?",
+  "link15": {
+    "text": "Edit tests",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "Preferred date",
+  "text50": "Time window",
+  "text51": "8:00–10:00 AM",
+  "text52": "10:00 AM–12:00 PM",
+  "text53": "4:00–6:00 PM",
+  "text54": "6:00–8:00 PM",
+  "text55": "Home sample collection",
+  "text56": "Add",
+  "text57": ". A technician brings a sterile kit.",
+  "text58": "Collection address",
+  "text59": "Street address",
+  "text60": "Area / thana",
+  "text61": "District",
+  "text62": "Choose district",
+  "text63": "Postcode",
+  "text64": "(optional)",
+  "text65": "Home collection is available inside Dhaka and Gazipur. Outside these areas the desk will confirm an alternative on WhatsApp.",
+  "text66": "Save these patient details for next time. They stay in this browser only.",
+  "text67": "Send request on WhatsApp",
+  "text68": "Nothing is charged or published here. By sending you agree to our",
+  "link16": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text69": "and",
+  "link17": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text70": "No account",
+  "text71": "WhatsApp handoff",
+  "text72": "Pay at the desk",
+  "text73": "Request summary",
+  "text74": "What you are sending",
+  "text75": "Send on WhatsApp",
+  "text76": "The message opens in WhatsApp. Press send there.",
+  "text77": "What happens next",
+  "text78": "1",
+  "text79": "Press send in WhatsApp",
+  "text80": "Nothing leaves this site until you do.",
+  "text81": "2",
+  "text82": "The desk confirms your serial",
+  "text83": "Usually within 10 minutes during opening hours.",
+  "text84": "3",
+  "text85": "Visit and pay at the desk",
+  "text86": "Cash, bKash, Nagad or card.",
+  "text87": "Request ready",
+  "text88": "One last tap in WhatsApp.",
+  "text89": "Press send in the WhatsApp tab. The front desk will reply with your serial and arrival time — this page alone does not book you.",
+  "text90": "Your reference",
+  "text91": "UP-000000-0000",
+  "text92": "Keep this reference for any follow-up message.",
+  "link18": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link19": {
+    "text": "Continue",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text93": "Nothing has been charged. We confirm every request manually on WhatsApp.",
+  "text94": "Recent requests on this device",
+  "link20": {
+    "text": "Book another",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "Upasham",
+  "text96": "Clinic & Diagnostics",
+  "text97": "A multi-specialty clinic and diagnostic centre in Uttara. Sixteen consultants, one lab and a front desk that answers on WhatsApp.",
+  "text98": "WhatsApp",
+  "text99": "+880 1817 807594",
+  "text100": "Front desk",
+  "text101": "Email",
+  "text102": "Services",
+  "link21": {
+    "text": "Departments",
+    "href": "/#departments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Diagnostic tests",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Health packages",
+    "href": "/tests#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Home collection",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Ambulance",
+    "href": "/#emergency",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Consultants",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text103": "Help",
+  "link27": {
+    "text": "How to book",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Report collection",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Fees & refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text104": "Emergency · 24 hours",
+  "link33": {
+    "text": "Call ambulance",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Directions",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text105": "bKash",
+  "text106": "Nagad",
+  "text107": "Visa",
+  "text108": "Mastercard",
+  "text109": "Cash at desk",
+  "text110": "ISO 9001 lab",
+  "text111": "Private reports",
+  "text112": "DGHS registered",
+  "text113": "2026",
+  "text114": "Upasham Clinic & Diagnostics",
+  "text115": ". All rights reserved.",
+  "link35": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

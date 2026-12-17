@@ -1,0 +1,26 @@
+{
+  "title": "Consultant profile & appointment request — Upasham Clinic & Diagnostics",
+  "description": "View chamber days, fees and languages, then request an appointment with an Upasham consultant. The front desk confirms your serial on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=1200&h=630&fit=crop&q=80&auto=format",
+  "imageAlt": null,
+  "og": {
+    "title": "Consultant profile & appointment request — Upasham",
+    "description": "Chamber days, fees and a WhatsApp appointment request for an Upasham consultant in Uttara, Dhaka.",
+    "type": "profile"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FCFFFE\">"
+  ]
+}

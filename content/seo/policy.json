@@ -1,0 +1,26 @@
+{
+  "title": "Privacy, terms, refunds & booking policy — Upasham Clinic & Diagnostics",
+  "description": "How Upasham Clinic handles your details, what an appointment request means, refund rules for tests and packages, and the full booking policy.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1200&h=630&fit=crop&q=80&auto=format",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Upasham Clinic & Diagnostics",
+    "description": "Privacy, terms, refunds and booking policy for Upasham Clinic in Uttara, Dhaka.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FCFFFE\">"
+  ]
+}

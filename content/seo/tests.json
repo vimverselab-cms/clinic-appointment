@@ -1,0 +1,26 @@
+{
+  "title": "Diagnostic tests & health packages — Upasham Clinic & Diagnostics",
+  "description": "Browse 47 diagnostic tests and 5 health check-up packages with prices, sample types, report times and preparation notes. Home collection in Dhaka for ৳300.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1579154204601-01588f351e67?w=1200&h=630&fit=crop&q=80&auto=format",
+  "imageAlt": null,
+  "og": {
+    "title": "Diagnostic tests & health packages — Upasham",
+    "description": "47 tests, 5 packages, transparent prices and home sample collection in Dhaka.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FCFFFE\">"
+  ]
+}

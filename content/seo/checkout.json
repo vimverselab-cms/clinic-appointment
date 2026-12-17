@@ -1,0 +1,26 @@
+{
+  "title": "Confirm your request — Upasham Clinic & Diagnostics",
+  "description": "Add patient details and send your appointment or test request to Upasham Clinic on WhatsApp. Your serial is confirmed by the front desk — nothing is charged online.",
+  "canonical": null,
+  "robots": {
+    "index": false,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FCFFFE\">"
+  ]
+}

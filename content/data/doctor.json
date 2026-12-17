@@ -1,0 +1,289 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "24/7 Emergency & Ambulance",
+  "link2": {
+    "text": "Report collection",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Find us",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text2": "Upasham",
+  "text3": "CLINIC & DIAGNOSTICS",
+  "link5": {
+    "text": "Departments",
+    "href": "/#departments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Doctors",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Tests",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Packages",
+    "href": "/tests#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "0",
+  "link11": {
+    "text": "Book appointment",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Doctors",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "Consultant",
+  "text6": "Consultant profile",
+  "text7": "Loading consultant…",
+  "text8": "We couldn't find that consultant",
+  "text9": "The link may be old, or the doctor's profile may have moved. Browse the full team instead — all chamber days are up to date.",
+  "link14": {
+    "text": "Browse all doctors",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Book a test instead",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Popular departments",
+  "text11": "Same department",
+  "text12": "Other consultants you may need",
+  "link16": {
+    "text": "All doctors",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text13": "Recently viewed",
+  "link17": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text14": "Next chamber",
+  "link18": {
+    "text": "Request appointment",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Upasham",
+  "text16": "Clinic & Diagnostics",
+  "text17": "A multi-specialty clinic and diagnostic centre in Uttara. Sixteen consultants, one lab and a front desk that answers on WhatsApp.",
+  "text18": "WhatsApp",
+  "text19": "+880 1817 807594",
+  "text20": "Front desk",
+  "text21": "Email",
+  "text22": "Services",
+  "link19": {
+    "text": "Departments",
+    "href": "/#departments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Diagnostic tests",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Health packages",
+    "href": "/tests#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Home collection",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Ambulance",
+    "href": "/#emergency",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Consultants",
+    "href": "/#doctors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text23": "Help",
+  "link25": {
+    "text": "How to book",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Report collection",
+    "href": "/tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Fees & refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text24": "Emergency · 24 hours",
+  "link31": {
+    "text": "Call ambulance",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Directions",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text25": "bKash",
+  "text26": "Nagad",
+  "text27": "Visa",
+  "text28": "Mastercard",
+  "text29": "Cash at desk",
+  "text30": "ISO 9001 lab",
+  "text31": "Private reports",
+  "text32": "DGHS registered",
+  "text33": "2026",
+  "text34": "Upasham Clinic & Diagnostics",
+  "text35": ". All rights reserved.",
+  "link33": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

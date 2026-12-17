@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="Doctor portrait placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0FAF7"/>
+      <stop offset="1" stop-color="#D6F4EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#g)"/>
+  <circle cx="300" cy="250" r="110" fill="#0E7C7B" opacity="0.14"/>
+  <circle cx="300" cy="250" r="84" fill="#0E7C7B" opacity="0.18"/>
+  <path d="M120 750c0-132 80-222 180-222s180 90 180 222z" fill="#0E7C7B" opacity="0.22"/>
+  <path d="M252 330v58c0 26 21 48 48 48s48-22 48-48v-58" fill="none" stroke="#0E7C7B" stroke-width="14" opacity="0.35" stroke-linecap="round"/>
+  <path d="M300 470c60 0 96 40 96 40l-20 90H224l-20-90s36-40 96-40z" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M330 520v70a26 26 0 0 0 52 0v-40" fill="none" stroke="#0E7C7B" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="382" cy="586" r="18" fill="none" stroke="#0E7C7B" stroke-width="10"/>
+  <text x="300" y="712" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="4" fill="#0E7C7B" opacity="0.55">UPASHAM</text>
+</svg>
